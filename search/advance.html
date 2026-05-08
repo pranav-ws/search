@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Advanced Search – Google</title>
+        <link rel="stylesheet" href="styles_advance.css">
+    </head>
+    <body>
+
+
+        <nav>
+            <a href="index.html">Google Search</a>
+        </nav>
+
+        <div class="page-wrapper">
+
+            <div class="logo">
+                <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+            </div>
+
+            <h1>Advanced Search</h1>
+
+            <form action="https://www.google.com/search" method="get">
+
+                <p class="form-section-title">Find pages with…</p>
+
+                <div class="form-group">
+                    <label for="q">All these words:</label>
+                    <div class="input-wrap">
+                        <input type="text" id="q" name="q" placeholder="e.g. python programming tutorial">
+                        <span class="hint">Type the important words</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="as_epq">This exact word or phrase:</label>
+                    <div class="input-wrap">
+                        <input type="text" id="as_epq" name="as_epq" placeholder="e.g. machine learning">
+                        <span class="hint">Put exact words in quotes</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="as_oq">Any of these words:</label>
+                    <div class="input-wrap">
+                        <input type="text" id="as_oq" name="as_oq" placeholder="e.g. cats OR dogs">
+                        <span class="hint">Type OR between all the words you want</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="as_eq">None of these words:</label>
+                    <div class="input-wrap">
+                        <input type="text" id="as_eq" name="as_eq" placeholder="e.g. salaries">
+                        <span class="hint">Put a minus sign before words you don't want</span>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <input type="submit" value="Advanced Search" class="btn-advanced-search">
+
+            </form>
+
+        </div>
+
+    </body>
+</html>

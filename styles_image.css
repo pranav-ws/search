@@ -1,0 +1,151 @@
+/* ── Google Image Search – CSS ── */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    font-size: 14px;
+    color: #202124;
+    background: #fff;
+    min-height: 100vh;
+}
+
+/* ── Top nav ── */
+nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #e8eaed;
+}
+
+nav a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ── Main container ── */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+}
+
+/* ── Google logo ── */
+.logo {
+    font-size: 72px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    margin-bottom: 6px;
+    user-select: none;
+}
+
+.logo span:nth-child(1) { color: #4285F4; }
+.logo span:nth-child(2) { color: #EA4335; }
+.logo span:nth-child(3) { color: #FBBC05; }
+.logo span:nth-child(4) { color: #4285F4; }
+.logo span:nth-child(5) { color: #34A853; }
+.logo span:nth-child(6) { color: #EA4335; }
+
+/* ── "Images" label under logo ── */
+.logo-label {
+    font-size: 20px;
+    color: #70757a;
+    margin-bottom: 32px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* ── Search form ── */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* ── Search bar wrapper ── */
+.search-bar {
+    display: flex;
+    align-items: center;
+    width: 560px;
+    max-width: 90vw;
+    height: 46px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 0 16px;
+    box-shadow: none;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    background: #fff;
+}
+
+.search-bar:focus-within {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    border-color: rgba(223, 225, 229, 0);
+    outline: none;
+}
+
+.search-bar input[type="text"] {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #202124;
+    background: transparent;
+}
+
+/* ── Buttons ── */
+.btn-group {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-group input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    color: #3c4043;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.btn-group input[type="submit"]:hover {
+    background-color: #f1f3f4;
+    border-color: #dadce0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    color: #202124;
+}
+
+/* ── Search icon inside bar ── */
+.search-icon {
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+    .container {
+        padding-top: 60px;
+    }
+
+    .logo {
+        font-size: 52px;
+    }
+
+    .search-bar {
+        width: 90vw;
+    }
+}
